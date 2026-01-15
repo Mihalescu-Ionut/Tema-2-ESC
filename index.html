@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generator de Fapte Inutile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="status-badge" id="statusBadge">🟢 API Online</div>
+
+        <h1>Știai că... ?</h1>
+        
+        <div class="content-box">
+            <p id="fact-text" class="fact-display">Apasă butonul pentru a genera un fapt interesant!</p>
+        </div>
+
+        <div class="meta-data">
+            <h3>Detalii Tehnice:</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID Fapt</th>
+                        <th>Limbă</th>
+                        <th>Sursă</th>
+                    </tr>
+                </thead>
+                <tbody id="meta-table-body">
+                    <tr>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>-</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <button id="generate-btn" onclick="getUselessFact()">Generează Fapt Nou</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
