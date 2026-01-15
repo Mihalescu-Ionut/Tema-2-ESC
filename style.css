@@ -1,0 +1,116 @@
+/* Resetare de bază */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container principal tip Card */
+.container {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    border: 1px solid #e1e4e8;
+}
+
+/* Badge Vizual */
+.status-badge {
+    display: inline-block;
+    background-color: #e6fffa;
+    color: #047857;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    border: 1px solid #b7eb8f;
+}
+
+h1 {
+    color: #2d3748;
+    margin-bottom: 1.5rem;
+}
+
+/* Zona de text principal */
+.content-box {
+    background-color: #edf2f7;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fact-display {
+    font-size: 1.2rem;
+    color: #4a5568;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+/* Tabelul */
+.meta-data {
+    margin-bottom: 2rem;
+    text-align: left;
+}
+
+.meta-data h3 {
+    font-size: 0.9rem;
+    color: #718096;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+table th, table td {
+    border: 1px solid #e2e8f0;
+    padding: 8px;
+    text-align: center;
+}
+
+table th {
+    background-color: #f7fafc;
+    color: #2d3748;
+}
+
+/* Butonul */
+button {
+    background-color: #3182ce;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #2b6cb0;
+}
+
+button:active {
+    transform: scale(0.98);
+}
